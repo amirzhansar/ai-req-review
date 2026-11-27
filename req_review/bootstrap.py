@@ -102,17 +102,25 @@ def check_gemini_key(key: str) -> tuple[bool | None, str]:
 
 
 def _read_key(prompt: str) -> str:
-    """Ввод ключа без показа на экране (вставка Ctrl+V или правой кнопкой работает)."""
+    """Ввод ключа без показа на экране. После ввода показываем, сколько символов получено,
+    чтобы было видно, что вставка сработала."""
     try:
         import getpass
-        return getpass.getpass(prompt).strip()
+        raw = getpass.getpass(prompt)
     except (EOFError, KeyboardInterrupt):
         return ""
     except Exception:
         try:
-            return input(prompt).strip()
+            raw = input(prompt)
         except (EOFError, KeyboardInterrupt):
             return ""
+    if "\x16" in raw:          # старая консоль Windows: Ctrl+V пришёл как символ, а не как вставка
+        print("  ! Похоже, Ctrl+V в этом окне не вставляет текст. Вставьте ключ ПРАВОЙ кнопкой мыши и нажмите Enter.")
+        return _read_key(prompt)
+    key = "".join(ch for ch in raw if ch.isprintable()).strip().strip('"').strip("'")
+    if key:
+        print(f"  Получено {len(key)} символов: {mask(key)}")
+    return key
 
 
 def ask_gemini_key(reason: str = "") -> str:
@@ -123,7 +131,9 @@ def ask_gemini_key(reason: str = "") -> str:
         print(reason)
     print("Получить ключ бесплатно: https://aistudio.google.com/apikey  (кнопка «Create API key»)")
     for attempt in range(3):
-        key = _read_key("Вставьте ключ и нажмите Enter (ввод не отображается; Enter без ключа — проверка без ИИ): ")
+        print("Вставьте ключ (правой кнопкой мыши или Ctrl+V) и нажмите Enter.")
+        print("Символы НЕ отображаются при вводе — так задумано, ключ вводится. Enter без ключа — проверка без ИИ.")
+        key = _read_key("Ключ: ")
         if not key:
             return ""
         ok, msg = check_gemini_key(key)
