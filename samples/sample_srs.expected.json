@@ -1,0 +1,21 @@
+{
+  "_comment": "Эталон экспертного ревью для sample_srs.docx. clean — требования без дефектов (замечания к ним = ложные срабатывания).",
+  "defects": [
+    {"req_ids": ["REQ-002"], "defect_type": "ambiguity"},
+    {"req_ids": ["REQ-003"], "defect_type": "subjectivity"},
+    {"req_ids": ["REQ-004"], "defect_type": "compound"},
+    {"req_ids": ["REQ-005"], "defect_type": "incomplete_condition"},
+    {"req_ids": ["REQ-006"], "defect_type": "no_subject"},
+    {"req_ids": ["REQ-007"], "defect_type": "negative"},
+    {"req_ids": ["REQ-008"], "defect_type": "undefined_term"},
+    {"req_ids": ["REQ-009", "REQ-010"], "defect_type": "contradiction"},
+    {"req_ids": ["REQ-011", "REQ-012"], "defect_type": "duplicate"},
+    {"req_ids": ["REQ-013"], "defect_type": "scope_issue"},
+    {"req_ids": ["REQ-014"], "defect_type": "no_quantity"},
+    {"req_ids": ["REQ-015"], "defect_type": "open_ended"},
+    {"req_ids": ["REQ-016"], "defect_type": "missing_dependency"},
+    {"req_ids": ["НФТ-01"], "defect_type": "design_decision"},
+    {"req_ids": ["НФТ-03"], "defect_type": "infeasible"}
+  ],
+  "clean": ["REQ-001", "НФТ-02"]
+}

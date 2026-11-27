@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="466" viewBox="0 0 860 466">
+  <rect width="860" height="466" rx="14" fill="#0c0c0c"/>
+  <rect width="860" height="36" rx="14" fill="#1f1f1f"/>
+  <rect y="20" width="860" height="16" fill="#1f1f1f"/>
+  <circle cx="22" cy="18" r="6" fill="#f87171"/>
+  <circle cx="42" cy="18" r="6" fill="#fbbf24"/>
+  <circle cx="62" cy="18" r="6" fill="#34d399"/>
+  <text x="430" y="23" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9ca3af">run.bat — Агент проверки требований</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="14.5" fill="#d4d4d4">
+    <text x="22" y="66">Выберите файл с требованиями в открывшемся окне…</text>
+    <text x="22" y="86">Файл: C:/Users/amir/Downloads/requirements.md</text>
+    <text x="22" y="106">Требований в документе: 25</text>
+    <text x="22" y="126" fill="#34d399">&#160;&#160;✓ Ключ AIza…  работает.</text>
+    <text x="22" y="146"></text>
+    <text x="22" y="166">[1/6] Разбор документа: requirements.md</text>
+    <text x="22" y="186">[2/6] Извлечение требований и контекста</text>
+    <text x="22" y="206">[3/6] Analyzer 1: лингвистические правила · кандидатов в дефекты: 16</text>
+    <text x="22" y="226">[4/6] Analyzer 2–5 (LLM: gemini / gemini-3.5-flash)</text>
+    <text x="22" y="246" fill="#9ca3af">&#160;&#160;Analyzer 2: требования 1–25 · Analyzer 3: связи</text>
+    <text x="22" y="266" fill="#9ca3af">&#160;&#160;Analyzer 5: сверка разделов (КП ↔ ФТ ↔ API ↔ данные) · Analyzer 4: документ</text>
+    <text x="22" y="286">[5/6] Quality &amp; Consistency Reviewer</text>
+    <text x="22" y="306">[6/6] Оценки и заключение</text>
+    <text x="22" y="326" fill="#6b7280">======================================================================</text>
+    <text x="22" y="346">Модель: gemini-3.5-flash</text>
+    <text x="22" y="366">Замечаний: 30 (критических 3 · существенных 13 · незначительных 9 · наблюдений 5)</text>
+    <text x="22" y="386">Начинать разработку: <tspan fill='#f87171'>Нет</tspan>.  Начинать тестирование: <tspan fill='#f87171'>Нет</tspan>.</text>
+    <text x="22" y="406">Заключение: <tspan fill='#f87171'>Не принят: доработать и провести повторное ревью</tspan></text>
+    <text x="22" y="426">Отчёт: <tspan fill='#67e8f9'>reports\requirements_review.xlsx</tspan></text>
+  </g>
+</svg>

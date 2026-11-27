@@ -1,0 +1,198 @@
+{
+  "_comment": "Ручная экспертная разметка дефектов документа хакатона (samples/hackathon_requirements.md). Совпадение: тип из types (или из той же группы) И (пересечение req_ids ИЛИ все keywords встречаются в цитате/объяснении замечания). keywords_in=\"explanation\" — искать ключевые слова только в объяснении (чтобы не засчитывать случайные совпадения в цитате).",
+  "defects": [
+    {
+      "name": "КП-2 противоречит Ф-2: покупка 31 января попадает в февральский счётчик",
+      "req_ids": [
+        "КП-2"
+      ],
+      "keywords": [
+        "феврал"
+      ],
+      "types": [
+        "contradiction"
+      ]
+    },
+    {
+      "name": "Ф-3 «максимум один push в месяц» против Ф-4 «независимо от истории»",
+      "req_ids": [
+        "Ф-3",
+        "Ф-4"
+      ],
+      "types": [
+        "contradiction"
+      ],
+      "need_all_ids": true
+    },
+    {
+      "name": "Метод GET для сохранения настройки",
+      "keywords": [
+        "get"
+      ],
+      "types": [
+        "contradiction",
+        "design_decision"
+      ]
+    },
+    {
+      "name": "Description: «Сохранение порога» и «чтение порога» одновременно",
+      "keywords": [
+        "description"
+      ],
+      "types": [
+        "contradiction",
+        "terminology",
+        "internal_contradiction"
+      ],
+      "keywords_in": "explanation"
+    },
+    {
+      "name": "Ошибка ERROR возвращается с кодом 200",
+      "keywords": [
+        "error",
+        "200"
+      ],
+      "types": [
+        "contradiction"
+      ]
+    },
+    {
+      "name": "«Successful — Created» / код 201 не описан",
+      "keywords": [
+        "201"
+      ],
+      "types": [
+        "missing_dependency",
+        "terminology",
+        "contradiction"
+      ]
+    },
+    {
+      "name": "Раздел 403 говорит, что возвращается 404",
+      "keywords": [
+        "403",
+        "404"
+      ],
+      "types": [
+        "contradiction"
+      ]
+    },
+    {
+      "name": "Код 404 не входит в перечень статусов",
+      "keywords": [
+        "404"
+      ],
+      "types": [
+        "missing_dependency",
+        "coverage_gap"
+      ]
+    },
+    {
+      "name": "amount: integer в запросе, string в ответе",
+      "keywords": [
+        "amount"
+      ],
+      "types": [
+        "terminology",
+        "contradiction"
+      ]
+    },
+    {
+      "name": "enabled: integer в запросе, string в ответе",
+      "keywords": [
+        "enabled"
+      ],
+      "types": [
+        "terminology",
+        "contradiction"
+      ]
+    },
+    {
+      "name": "Суммы в тиынах (данные) и в тенге (порог, API)",
+      "keywords": [
+        "тиын"
+      ],
+      "types": [
+        "terminology",
+        "contradiction"
+      ]
+    },
+    {
+      "name": "Content-Type json при отсутствии тела запроса",
+      "keywords": [
+        "content-type"
+      ],
+      "types": [
+        "internal_contradiction",
+        "contradiction",
+        "terminology"
+      ]
+    },
+    {
+      "name": "Не заполнен Prod URL",
+      "keywords": [
+        "prod"
+      ],
+      "types": [
+        "open_ended",
+        "coverage_gap"
+      ]
+    },
+    {
+      "name": "Требования к тестированию — заглушка «заполняются тестировщиками»",
+      "keywords": [
+        "тестировщик"
+      ],
+      "types": [
+        "open_ended",
+        "coverage_gap"
+      ]
+    },
+    {
+      "name": "Чек-лист ревью и версия документа не заполнены",
+      "keywords": [
+        "чек-лист"
+      ],
+      "types": [
+        "open_ended",
+        "missing_constraints"
+      ]
+    },
+    {
+      "name": "Блок согласующих пуст",
+      "keywords": [
+        "согласующ"
+      ],
+      "types": [
+        "open_ended"
+      ]
+    },
+    {
+      "name": "Не описано: возврат после отправленного push и повторное достижение порога",
+      "req_ids": [
+        "Ф-2",
+        "Ф-3"
+      ],
+      "keywords": [
+        "возврат"
+      ],
+      "types": [
+        "missing_scenario",
+        "incomplete_condition",
+        "contradiction"
+      ]
+    },
+    {
+      "name": "Нет метода API для чтения настроек и суммы за месяц, хотя UI их показывает",
+      "keywords": [
+        "чтени"
+      ],
+      "types": [
+        "coverage_gap",
+        "missing_scenario",
+        "missing_dependency"
+      ]
+    }
+  ],
+  "clean": []
+}

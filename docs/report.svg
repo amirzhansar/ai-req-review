@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="474" viewBox="0 0 860 474">
+  <rect width="860" height="474" rx="14" fill="#ffffff"/>
+  <rect width="860" height="36" rx="14" fill="#e5e7eb"/>
+  <rect y="20" width="860" height="16" fill="#e5e7eb"/>
+  <circle cx="22" cy="18" r="6" fill="#f87171"/>
+  <circle cx="42" cy="18" r="6" fill="#fbbf24"/>
+  <circle cx="62" cy="18" r="6" fill="#34d399"/>
+  <text x="430" y="23" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#9ca3af">requirements_review.xlsx — Заключение ревью</text>
+  <text x="24" y="66" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1f3864">Отчёт о ревью требований</text>
+  <text x="24" y="86" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-style="italic" fill="#6b7280">Уведомление о расходах по карте · gemini-3.5-flash</text>
+  <rect x="24" y="100" width="225" height="30" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+  <text x="32" y="119.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#111827" text-anchor="start" font-weight="700">Решение по документу</text>
+  <rect x="249" y="100" width="587" height="30" fill="#f8cbad" stroke="#d1d5db" stroke-width="1"/>
+  <text x="257" y="119.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" fill="#111827" text-anchor="start" font-weight="700">Не принят: доработать и провести повторное ревью</text>
+  <rect x="24" y="130" width="225" height="28" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+  <text x="32" y="148.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#111827" text-anchor="start" font-weight="700">Можно начинать разработку?</text>
+  <rect x="249" y="130" width="70" height="28" fill="#f8cbad" stroke="#d1d5db" stroke-width="1"/>
+  <text x="284.0" y="148.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">Нет</text>
+  <rect x="319" y="130" width="517" height="28" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="327" y="148.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#111827" text-anchor="start">3 критических дефекта: реализация приведёт к ошибочному поведению</text>
+  <rect x="24" y="158" width="225" height="28" fill="#f3f4f6" stroke="#d1d5db" stroke-width="1"/>
+  <text x="32" y="176.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#111827" text-anchor="start" font-weight="700">Можно начинать тестирование?</text>
+  <rect x="249" y="158" width="70" height="28" fill="#f8cbad" stroke="#d1d5db" stroke-width="1"/>
+  <text x="284.0" y="176.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#111827" text-anchor="middle" font-weight="700">Нет</text>
+  <rect x="319" y="158" width="517" height="28" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="327" y="176.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#111827" text-anchor="start">критерии приёмки противоречат требованиям</text>
+  <text x="24" y="206" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f3864">Итоги по дефектам</text>
+  <rect x="24" y="214" width="162" height="24" fill="#1f3864" stroke="#1f3864" stroke-width="1"/>
+  <text x="105.0" y="230.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Критический</text>
+  <rect x="24" y="238" width="162" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="105.0" y="255.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#c00000" text-anchor="middle" font-weight="700">3</text>
+  <rect x="186.4" y="214" width="162" height="24" fill="#1f3864" stroke="#1f3864" stroke-width="1"/>
+  <text x="267.4" y="230.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Существенный</text>
+  <rect x="186.4" y="238" width="162" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="267.4" y="255.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#e46c0a" text-anchor="middle" font-weight="700">13</text>
+  <rect x="348.8" y="214" width="162" height="24" fill="#1f3864" stroke="#1f3864" stroke-width="1"/>
+  <text x="429.8" y="230.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Незначительный</text>
+  <rect x="348.8" y="238" width="162" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="429.8" y="255.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#bf9000" text-anchor="middle" font-weight="700">9</text>
+  <rect x="511.20000000000005" y="214" width="162" height="24" fill="#1f3864" stroke="#1f3864" stroke-width="1"/>
+  <text x="592.2" y="230.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Наблюдение</text>
+  <rect x="511.20000000000005" y="238" width="162" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="592.2" y="255.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#2f75b5" text-anchor="middle" font-weight="700">5</text>
+  <rect x="673.6" y="214" width="162" height="24" fill="#1f3864" stroke="#1f3864" stroke-width="1"/>
+  <text x="754.6" y="230.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Всего</text>
+  <rect x="673.6" y="238" width="162" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="754.6" y="255.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#111827" text-anchor="middle" font-weight="700">30</text>
+  <text x="24" y="284" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1f3864">Условия принятия: что исправить в первую очередь</text>
+  <rect x="24" y="292" width="150" height="24" fill="#1f3864" stroke="#1f3864" stroke-width="1"/>
+  <text x="99.0" y="308.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Где</text>
+  <rect x="174" y="292" width="120" height="24" fill="#1f3864" stroke="#1f3864" stroke-width="1"/>
+  <text x="234.0" y="308.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Критичность</text>
+  <rect x="294" y="292" width="542" height="24" fill="#1f3864" stroke="#1f3864" stroke-width="1"/>
+  <text x="565.0" y="308.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">Что не так</text>
+  <rect x="24" y="316" width="150" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="32" y="333.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827" text-anchor="start">КП-2, Ф-2 · строка 64</text>
+  <rect x="174" y="316" width="120" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="234.0" y="333.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#c00000" text-anchor="middle" font-weight="700">Критический</text>
+  <rect x="294" y="316" width="542" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="302" y="333.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827" text-anchor="start">Критерий приёмки противоречит Ф-2: покупка 31 января — в февральском счётчике</text>
+  <rect x="24" y="342" width="150" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="32" y="359.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827" text-anchor="start">API · строка 104</text>
+  <rect x="174" y="342" width="120" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="234.0" y="359.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#c00000" text-anchor="middle" font-weight="700">Критический</text>
+  <rect x="294" y="342" width="542" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="302" y="359.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827" text-anchor="start">Метод GET указан для операции, которая сохраняет настройку</text>
+  <rect x="24" y="368" width="150" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="32" y="385.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827" text-anchor="start">API · строка 165</text>
+  <rect x="174" y="368" width="120" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="234.0" y="385.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#e46c0a" text-anchor="middle" font-weight="700">Существенный</text>
+  <rect x="294" y="368" width="542" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="302" y="385.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827" text-anchor="start">Ошибка ERROR возвращается с успешным кодом 200</text>
+  <rect x="24" y="394" width="150" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="32" y="411.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827" text-anchor="start">AUTO-002, Ф-1 · строка 49</text>
+  <rect x="174" y="394" width="120" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="234.0" y="411.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#e46c0a" text-anchor="middle" font-weight="700">Существенный</text>
+  <rect x="294" y="394" width="542" height="26" fill="#ffffff" stroke="#d1d5db" stroke-width="1"/>
+  <text x="302" y="411.5" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" fill="#111827" text-anchor="start">Суммы в тиынах и в тенге — правило пересчёта не задано</text>
+  <rect x="24" y="434" width="168" height="24" rx="4" fill="#ffffff" stroke="#1f3864"/>
+  <text x="108.0" y="450" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#1f3864" font-weight="700">Заключение ревью</text>
+  <rect x="198" y="434" width="168" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="282.0" y="450" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">Журнал замечаний</text>
+  <rect x="372" y="434" width="168" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="456.0" y="450" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">Вопросы к автору</text>
+  <rect x="546" y="434" width="114" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="603.0" y="450" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">Требования</text>
+  <rect x="666" y="434" width="96" height="24" rx="4" fill="#f3f4f6" stroke="#d1d5db"/>
+  <text x="714.0" y="450" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#6b7280">Методика</text>
+</svg>
