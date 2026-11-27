@@ -1,0 +1,3 @@
+# .bat-файлы Windows читает только с переводами строк CRLF — фиксируем это для всех клонов
+*.bat text eol=crlf
+*.cmd text eol=crlf
