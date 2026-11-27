@@ -275,5 +275,5 @@ python tests/test_llm_resilience.py    # перегрузка, квоты, см�
 ---
 
 <div align="center">
-<sub>Сделано для аналитиков и QA · <a href="LICENSE">Лицензия</a> · <a href="#readme">Наверх ↑</a></sub>
+<sub>Сделано для аналитиков · <a href="LICENSE">Лицензия</a> · <a href="#readme">Наверх ↑</a></sub>
 </div>
