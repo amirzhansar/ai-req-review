@@ -2,7 +2,7 @@
 """Requirements Quality Review Agent — статический аудит качества требований.
 
 Запуск одной командой: путь к файлу требований и путь к файлу отчёта.
-  python review.py docs/requirements.md reports/report.xlsx     # Gemini (ключ GEMINI_API_KEY в .env)
+  python review.py docs/requirements.md reports/report.pdf      # Gemini (ключ GEMINI_API_KEY в .env)
   python review.py docs/requirements.pdf reports/report.docx --also xlsx,json
   python review.py docs/requirements.md reports/report.md --provider ollama --model qwen2.5:14b
   python review.py docs/requirements.md reports/report.md --provider none   # только правила, без ИИ
@@ -146,8 +146,8 @@ def main(argv=None) -> int:
                     help="Файл с требованиями: .pdf (с текстом, не скан), .docx, .xlsx, .md, .txt. "
                          "Старые .doc/.xls пересохраните в .docx/.xlsx")
     ap.add_argument("report", nargs="?", default=None,
-                    help="Файл отчёта: .md, .docx, .pdf, .xlsx или .json (по умолчанию reports/<имя>_review.xlsx)")
-    ap.add_argument("--also", default="", help="Дополнительные форматы рядом с отчётом, например: xlsx,json")
+                    help="Файл отчёта: .md, .docx, .pdf, .xlsx или .json (по умолчанию reports/<имя>_review.pdf)")
+    ap.add_argument("--also", default="", help="Дополнительные форматы рядом с отчётом, например: xlsx,docx,json")
     ap.add_argument("--provider", default=os.getenv("REQ_REVIEW_PROVIDER", "gemini"),
                     help="gemini | ollama | lmstudio | openai | none (только правила). По умолчанию gemini")
     ap.add_argument("--model", default=None, help="Имя модели (по умолчанию зависит от провайдера)")
@@ -209,7 +209,7 @@ def main(argv=None) -> int:
     from req_review.report import SUPPORTED, write_report
 
     extra = Path(args.context).read_text(encoding="utf-8") if args.context else ""
-    report = Path(args.report) if args.report else Path("reports") / f"{doc.stem}_review.xlsx"
+    report = Path(args.report) if args.report else Path("reports") / f"{doc.stem}_review.pdf"
     if report.suffix.lower() not in SUPPORTED:
         print(f"Формат отчёта {report.suffix or '(без расширения)'} не поддерживается: {', '.join(sorted(SUPPORTED))}")
         return 2

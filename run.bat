@@ -19,9 +19,9 @@ echo При первом запуске агент установит библи
 echo вставьте его и нажмите Enter, или просто нажмите Enter, чтобы проверить без ИИ.
 echo.
 if "%~1"=="" (
-  %PY% review.py --also docx --open
+  %PY% review.py --open
 ) else (
-  %PY% review.py "%~1" "reports\%~n1_review.xlsx" --also docx --open
+  %PY% review.py "%~1" "reports\%~n1_review.pdf" --open
 )
 if errorlevel 2 (
   echo.

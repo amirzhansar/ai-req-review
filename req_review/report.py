@@ -468,7 +468,7 @@ def render_pdf(D, r, path: Path):
     W = 17.4
 
     def P(t, st=base):
-        return Paragraph(escape(str(t or "")).replace("\n", "<br/>"), st)
+        return Paragraph(escape("" if t is None else str(t)).replace("\n", "<br/>"), st)
 
     grid = [("FONTNAME", (0, 0), (-1, -1), "RRFont"), ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#BFBFBF")),
             ("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 3), ("RIGHTPADDING", (0, 0), (-1, -1), 3)]
